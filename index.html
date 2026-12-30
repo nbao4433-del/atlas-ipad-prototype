@@ -9,11 +9,11 @@
   <link rel="manifest" href="./assets/manifest-E4S-sKug.webmanifest">
   <link rel="apple-touch-icon" href="./icon-180.png">
   <title>Atlas 3D · iPad offline</title>
-  <script type="module" crossorigin src="./assets/index-BfxHWBvQ.js"></script>
+  <script type="module" crossorigin src="./assets/index-Ce5xfQeG.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-CCS3vypY.css">
 </head>
 <body>
-  <header><div class="brand">◈ <b>ATLAS</b><small>RUSTONANA WEB · v0.2.1 · web.9</small></div><div class="top-actions"><button id="language-toggle">VI / EN</button><button id="offline" aria-live="polite">Đang kiểm tra…</button></div></header>
+  <header><div class="brand">◈ <b>ATLAS</b><small>RUSTONANA WEB · v0.2.1 · web.10</small></div><div class="top-actions"><button id="language-toggle">VI / EN</button><button id="offline" aria-live="polite">Đang kiểm tra…</button></div></header>
   <main>
     <section class="viewer" aria-label="Mô hình giải phẫu 3D">
       <div class="viewer-head"><span>ATLAS GIẢI PHẪU · Z-ANATOMY</span><div class="view-actions"><button id="undo" title="Hoàn tác">↶</button><button id="redo" title="Làm lại">↷</button><button id="reset">Đặt lại góc nhìn</button></div></div>
@@ -23,6 +23,7 @@
     </section>
     <aside>
       <label class="search">⌕ <input id="search" placeholder="Tìm cấu trúc…" autocomplete="off"></label>
+      <section id="search-results" hidden><h2 id="result-title" aria-live="polite">Gợi ý</h2><div id="results" class="results"></div></section>
       <button id="exam-open" class="exam-open" disabled>Ôn tập nhanh</button>
       <h2>Cây giải phẫu</h2><div id="tree" class="tree"></div>
       <h2>Hệ cơ quan</h2>
@@ -37,7 +38,7 @@
         <button id="delete-pack" class="storage-delete" disabled>Xóa dữ liệu đã lưu</button>
         <progress id="save-progress" max="100" value="0" hidden></progress>
       </section>
-      <h2 id="result-title">Tra cứu cấu trúc</h2><div id="results" class="results"></div>
+      
       <h2>Điểm mốc đã lưu</h2><div id="landmarks" class="results"></div>
       <button id="attribution" class="credits-button">Nguồn dữ liệu và giấy phép</button>
     </aside>
