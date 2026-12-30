@@ -1,0 +1,77 @@
+{
+  "packId": "za-anatomy",
+  "version": "0.1.0",
+  "totalBytes": 106481480,
+  "parts": [
+    {
+      "name": "model.glb.part000",
+      "size": 8388608,
+      "sha256": "611b2c8ecf38862d936ba22eda93587c5d7e1f9b1c640c413588fad943265d16"
+    },
+    {
+      "name": "model.glb.part001",
+      "size": 8388608,
+      "sha256": "51f43bf82a4cf775c87d1f5bbb54095e1f9f5ab868b95d76201386f73fbd1c44"
+    },
+    {
+      "name": "model.glb.part002",
+      "size": 8388608,
+      "sha256": "1db7780b6479a81c42b514952ee4e675ef5f8712549993c952ba7473796a1942"
+    },
+    {
+      "name": "model.glb.part003",
+      "size": 8388608,
+      "sha256": "017eee8c25824f99f231a5751f98c2ffdd77a51b7cce425638bed415bbd05deb"
+    },
+    {
+      "name": "model.glb.part004",
+      "size": 8388608,
+      "sha256": "39d0110ac6f17bf7e43088cb0419b15462116365bdc25f0d1f0bfbb837db29b8"
+    },
+    {
+      "name": "model.glb.part005",
+      "size": 8388608,
+      "sha256": "0a92ed6bc04e9e012802d140bdc499ec943aea9085d2a6c1d671032ee58094fe"
+    },
+    {
+      "name": "model.glb.part006",
+      "size": 8388608,
+      "sha256": "88aa9479c6323428245613c6283924438568ec5702a92bfef26594c60700395e"
+    },
+    {
+      "name": "model.glb.part007",
+      "size": 8388608,
+      "sha256": "b42bc5b46c49ed0e598c8f06e1e8c5e72a23b326542a8b1eab90afdd1da8e223"
+    },
+    {
+      "name": "model.glb.part008",
+      "size": 8388608,
+      "sha256": "5e252f5f0bd8e019b628979642abcc10ac8ab64ac6f09b13651b177a122102cc"
+    },
+    {
+      "name": "model.glb.part009",
+      "size": 8388608,
+      "sha256": "73c6d57c07912e3afa3e5571f9bd7abdbe68f3cd948918f12b8ded51c641cb5d"
+    },
+    {
+      "name": "model.glb.part010",
+      "size": 8388608,
+      "sha256": "93b84d4296b9628b3f63f0ddfdf26c5f219778d3fb4dd7805debdfabf1515a23"
+    },
+    {
+      "name": "model.glb.part011",
+      "size": 8388608,
+      "sha256": "d35977b6a63c95ba21b8c38671f2fc6e11493d89f8fe483453963c7a0bbded39"
+    },
+    {
+      "name": "model.glb.part012",
+      "size": 5818184,
+      "sha256": "d7083d585f376728deef8f067419a2cb759c53d49818aa22acfdec67afadb792"
+    }
+  ],
+  "files": [
+    "anatomy.json",
+    "vi.json",
+    "manifest.toml"
+  ]
+}

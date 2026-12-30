@@ -1,0 +1,11 @@
+DEPLOY / CÀI TRÊN IPAD
+
+1. Giải nén gói này. Upload NỘI DUNG bên trong dist/ lên gốc repository GitHub Pages. Giữ nguyên thư mục assets/ và pack/.
+2. Trong GitHub, vào Settings > Pages, chọn Deploy from a branch, branch main, folder /(root), rồi Save.
+3. Mở link HTTPS của GitHub Pages bằng Safari trên iPad, chờ app tải, rồi bấm “Tải atlas về iPad · khoảng 109 MB”. Giữ Safari mở đến khi hiện “Atlas sẵn sàng”.
+4. Dùng Share > Add to Home Screen. Mở app lại một lần khi có mạng để service worker cache các tệp giao diện.
+5. Bật Airplane Mode, mở biểu tượng Atlas. Dữ liệu GLB và metadata được đọc từ IndexedDB trên iPad.
+
+Để xóa pack đã tải, mở mục Dữ liệu ngoại tuyến và chọn Xóa dữ liệu đã lưu. Safari có quyền quản lý và dọn bộ nhớ website khi thiết bị thiếu chỗ. Nếu xóa, cần mạng để tải pack lại.
+
+Đây là bản web port sớm, chưa đủ mọi tính năng RustOnAna. Kiểm tra hiệu năng trên iPad thật trước khi dùng lâu.

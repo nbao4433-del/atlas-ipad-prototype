@@ -1,0 +1,13 @@
+id = "za-anatomy"
+name = "Z-Anatomy"
+version = "0.1.0"
+format_version = 1
+license = "Models: Z-Anatomy (CC BY-SA 4.0, Lluís Vinent Juanico); BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International; notes: Wikipedia (CC BY-SA 4.0)"
+body_height_m = 1.7400
+structures = 3896
+systems = 9
+nodes = 1941
+triangles = 4003437
+vertices = 2302849
+notes = 1398
+source = "Z-Anatomy Startup.blend (Blender 5.1 headless export)"

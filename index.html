@@ -6,27 +6,44 @@
   <meta name="theme-color" content="#101820">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="styles.css">
-  <title>Atlas 3D · Prototype iPad</title>
+  <link rel="manifest" href="./assets/manifest-E4S-sKug.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-180.png">
+  <title>Atlas 3D · iPad offline</title>
+  <script type="module" crossorigin src="./assets/index-Dfz65316.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CCS3vypY.css">
 </head>
 <body>
-  <header><div class="brand">◈ <b>ATLAS</b><small>3D · BẢN THỬ</small></div><button id="offline" aria-live="polite">Đang kiểm tra offline…</button></header>
+  <header><div class="brand">◈ <b>ATLAS</b><small>GIẢI PHẪU 3D</small></div><div class="top-actions"><button id="language-toggle">VI / EN</button><button id="offline" aria-live="polite">Đang kiểm tra…</button></div></header>
   <main>
-    <section class="viewer" aria-label="Mô hình 3D thử nghiệm">
-      <div class="viewer-head"><span>TOÀN THÂN · MÔ HÌNH MINH HỌA</span><button id="reset">Đặt lại góc nhìn</button></div>
-      <canvas id="model" aria-label="Mô hình 3D minh họa có thể xoay bằng thao tác kéo"></canvas>
-      <div class="hint">Kéo để xoay · chụm/mở hai ngón để phóng to</div>
-      <div class="legend"><i></i> Hệ xương <i class="blue"></i> Hệ cơ</div>
+    <section class="viewer" aria-label="Mô hình giải phẫu 3D">
+      <div class="viewer-head"><span>ATLAS GIẢI PHẪU · Z-ANATOMY</span><div class="view-actions"><button id="undo" title="Hoàn tác">↶</button><button id="redo" title="Làm lại">↷</button><button id="reset">Đặt lại góc nhìn</button></div></div>
+      <canvas id="model" aria-label="Mô hình giải phẫu 3D, xoay và phóng to bằng cảm ứng"></canvas>
+      <div class="hint">Kéo để xoay · chụm/mở để thu phóng · chạm cấu trúc để xem</div>
+      <div class="detail" id="detail" hidden></div>
     </section>
     <aside>
       <label class="search">⌕ <input id="search" placeholder="Tìm cấu trúc…" autocomplete="off"></label>
+      <button id="exam-open" class="exam-open" disabled>Ôn tập nhanh</button>
+      <h2>Cây giải phẫu</h2><div id="tree" class="tree"></div>
       <h2>Hệ cơ quan</h2>
       <div class="systems" id="systems"></div>
-      <div class="note"><b>Prototype</b><p>Mô hình đang hiển thị là hình khối tổng hợp để thử giao diện và thao tác. Chưa chứa atlas giải phẫu RustOnAna.</p></div>
+      <details class="settings"><summary>Cài đặt hiển thị</summary><label>Chất lượng hình ảnh<select id="quality"><option value="low">Tiết kiệm pin</option><option value="balanced" selected>Cân bằng</option><option value="high">Chi tiết cao</option></select></label><label class="check-label"><input type="checkbox" id="pastel"> Màu pastel</label><label>Độ phơi sáng<input id="exposure" type="range" min="0.65" max="1.8" step="0.05" value="1.15"></label></details>
+      <section class="storage" aria-labelledby="storage-title">
+        <h2 id="storage-title">Dữ liệu ngoại tuyến</h2>
+        <p id="storage-state">Đang kiểm tra bộ nhớ…</p>
+        <div class="storage-meter"><span id="storage-meter"></span></div>
+        <small id="storage-detail">Bộ nhớ website do Safari quản lý.</small>
+        <button id="download-pack" class="storage-action" hidden>Tải atlas về iPad · khoảng 109 MB</button>
+        <button id="delete-pack" class="storage-delete" disabled>Xóa dữ liệu đã lưu</button>
+        <progress id="save-progress" max="100" value="0" hidden></progress>
+      </section>
+      <h2 id="result-title">Tra cứu cấu trúc</h2><div id="results" class="results"></div>
+      <h2>Điểm mốc đã lưu</h2><div id="landmarks" class="results"></div>
+      <button id="attribution" class="credits-button">Nguồn dữ liệu và giấy phép</button>
     </aside>
   </main>
-  <footer>Chạy hoàn toàn trên thiết bị sau lần tải đầu · Không gửi dữ liệu đi đâu</footer>
-  <script src="app.js"></script>
+  <footer>Pack được lưu trên thiết bị · Có thể xóa trong phần Dữ liệu ngoại tuyến</footer>
+  <dialog id="credits"><button id="close-credits">Đóng</button><h2>Ghi công dữ liệu</h2><p>Z-Anatomy của Lluís Vinent Juanico, cùng đóng góp của Gauthier Kervyn · CC BY-SA 4.0.</p><p>BodyParts3D © The Database Center for Life Science · CC BY 4.0.</p><p>Ghi chú giải phẫu được trích từ Wikipedia qua Z-Anatomy · CC BY-SA 4.0. Xem THIRD-PARTY-NOTICES.md để biết đầy đủ nguồn và citation.</p></dialog>
+  <dialog id="exam"><button id="exam-close">Đóng</button><h2>Bài kiểm tra</h2><div class="exam-config"><label>Dạng bài<select id="exam-mode"><option value="choice">Trắc nghiệm</option><option value="writing">Viết tên</option><option value="locate">Tìm trên mô hình</option></select></label><label>Nguồn câu hỏi<select id="exam-source"><option value="systems">Các hệ đang bật</option><option value="node">Nhánh trong cây</option></select></label><label id="exam-node-wrap" hidden>Nhánh<select id="exam-node"></select></label><label>Vùng cơ thể<select id="exam-region"><option value="">Tất cả vùng</option></select></label><label>Số câu<select id="exam-count"><option>5</option><option selected>10</option><option>20</option><option value="all">Tất cả</option></select></label><label>Đồng hồ<select id="exam-timer"><option value="none">Không giới hạn</option><option value="total">Tổng thời gian</option><option value="question">Mỗi câu</option></select></label><label>Giây<input id="exam-seconds" type="number" min="10" max="3600" value="30"></label><label>Trừ điểm khi sai<input id="exam-penalty" type="number" min="0" max="100" value="0"></label><label class="check-label"><input id="exam-strict" type="checkbox"> Chấm nghiêm ngặt</label><label class="check-label"><input id="exam-variants" type="checkbox" checked> Gồm biến thể</label><label class="check-label"><input id="exam-landmarks" type="checkbox"> Gồm điểm mốc (Tìm)</label></div><label class="exam-mode">Mẫu đề đã lưu<select id="exam-presets"><option value="">Chọn mẫu…</option></select></label><button id="preset-save">Lưu mẫu đề hiện tại</button><button id="exam-start" class="exam-open">Bắt đầu</button><div id="exam-body" hidden></div></dialog>
 </body>
 </html>
