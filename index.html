@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101820">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <title>Atlas 3D · Prototype iPad</title>
+</head>
+<body>
+  <header><div class="brand">◈ <b>ATLAS</b><small>3D · BẢN THỬ</small></div><button id="offline" aria-live="polite">Đang kiểm tra offline…</button></header>
+  <main>
+    <section class="viewer" aria-label="Mô hình 3D thử nghiệm">
+      <div class="viewer-head"><span>TOÀN THÂN · MÔ HÌNH MINH HỌA</span><button id="reset">Đặt lại góc nhìn</button></div>
+      <canvas id="model" aria-label="Mô hình 3D minh họa có thể xoay bằng thao tác kéo"></canvas>
+      <div class="hint">Kéo để xoay · chụm/mở hai ngón để phóng to</div>
+      <div class="legend"><i></i> Hệ xương <i class="blue"></i> Hệ cơ</div>
+    </section>
+    <aside>
+      <label class="search">⌕ <input id="search" placeholder="Tìm cấu trúc…" autocomplete="off"></label>
+      <h2>Hệ cơ quan</h2>
+      <div class="systems" id="systems"></div>
+      <div class="note"><b>Prototype</b><p>Mô hình đang hiển thị là hình khối tổng hợp để thử giao diện và thao tác. Chưa chứa atlas giải phẫu RustOnAna.</p></div>
+    </aside>
+  </main>
+  <footer>Chạy hoàn toàn trên thiết bị sau lần tải đầu · Không gửi dữ liệu đi đâu</footer>
+  <script src="app.js"></script>
+</body>
+</html>
